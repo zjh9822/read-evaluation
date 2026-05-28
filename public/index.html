@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英语朗读测评</title>
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <link rel="stylesheet" href="/css/student.css">
+</head>
+<body>
+  <div id="app-main"></div>
+
+  <!-- HTML转义工具函数 -->
+  <script>
+    function escHtml(str) {
+      if (!str) return '';
+      const div = document.createElement('div');
+      div.appendChild(document.createTextNode(str));
+      return div.innerHTML;
+    }
+  </script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/router.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/views/student-login.js"></script>
+  <script src="/js/views/student-home.js"></script>
+  <script src="/js/views/student-evaluate.js"></script>
+  <script src="/js/views/student-history.js"></script>
+  <script src="/js/views/teacher-login.js"></script>
+  <!-- 管理员后台 -->
+  <script src="/js/views/admin-dashboard.js"></script>
+  <script src="/js/views/admin-teachers.js"></script>
+  <script src="/js/views/admin-students.js"></script>
+  <!-- 教师后台 -->
+  <script src="/js/views/teacher-dashboard.js"></script>
+  <script src="/js/views/teacher-students.js"></script>
+  <script src="/js/views/teacher-assessments.js"></script>
+  <script>
+    // 路由注册
+    Router.register('/', () => Router.navigate('/student/login'));
+    Router.register('/student/login', (c) => StudentLoginView.render(c));
+    Router.register('/student/home', (c) => StudentHomeView.render(c));
+    Router.register('/student/evaluate/:id', (c, p) => StudentEvaluateView.render(c, p));
+    Router.register('/student/history', (c) => StudentHistoryView.render(c));
+    Router.register('/teacher/login', (c) => TeacherLoginView.render(c));
+    // 管理员后台
+    Router.register('/admin/dashboard', (c) => AdminDashboardView.render(c));
+    Router.register('/admin/teachers', (c) => AdminTeachersView.render(c));
+    Router.register('/admin/students', (c) => AdminStudentsView.render(c));
+    // 教师后台
+    Router.register('/teacher/dashboard', (c) => TeacherDashboardView.render(c));
+    Router.register('/teacher/students', (c) => TeacherStudentsView.render(c));
+    Router.register('/teacher/assessments', (c) => TeacherAssessmentsView.render(c));
+    Router.register('/teacher/assessment/edit/:id', (c, p) => TeacherAssessmentsView.renderEdit(c, p));
+
+    Router.init();
+  </script>
+</body>
+</html>

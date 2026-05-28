@@ -1,0 +1,115 @@
+/* ==============================================
+   统一设计令牌 — 英语朗读测评系统
+   所有颜色、间距、圆角、阴影、过渡的唯一定义源
+   ============================================== */
+
+:root {
+  /* ===== 主色系（Indigo） ===== */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-light: #818CF8;
+  --color-primary-bg: #EEF2FF;
+
+  /* ===== 辅助彩色 ===== */
+  --color-teal: #0D9488;
+  --color-teal-bg: #F0FDFA;
+  --color-amber: #F59E0B;
+  --color-amber-bg: #FFFBEB;
+  --color-rose: #F43F5E;
+  --color-rose-bg: #FFF1F2;
+
+  /* ===== 功能色 ===== */
+  --color-danger: #EF4444;
+  --color-danger-hover: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-danger-bg-hover: #FEE2E2;
+  --color-danger-border: #FCA5A5;
+  --color-danger-bar-bg: #FECACA;
+
+  --color-success: #10B981;
+  --color-success-hover: #059669;
+  --color-success-bg: #ECFDF5;
+
+  --color-warning: #F59E0B;
+  --color-warning-text: #D97706;
+  --color-warning-bg: #FFFBEB;
+  --color-warning-border: #FDE68A;
+
+  --color-info-bg: #EFF6FF;
+  --color-info-text: #2563EB;
+
+  --color-purple-bg: #F5F3FF;
+  --color-purple-text: #7C3AED;
+
+  /* ===== 教师端品牌色 ===== */
+  --color-brand-teacher: #F97316;
+  --color-brand-teacher-bg: #FFF7ED;
+
+  /* ===== 灰度 ===== */
+  --gray-50: #F9FAFB;
+  --gray-100: #F3F4F6;
+  --gray-200: #E5E7EB;
+  --gray-300: #D1D5DB;
+  --gray-400: #9CA3AF;
+  --gray-500: #6B7280;
+  --gray-600: #4B5563;
+  --gray-700: #374151;
+  --gray-800: #1F2937;
+  --gray-900: #111827;
+
+  /* ===== 布局 ===== */
+  --sidebar-bg: #1E1B4B;
+  --sidebar-width: 220px;
+  --topbar-height: 56px;
+
+  /* ===== 圆角 ===== */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 60px;
+  --radius-pill: 999px;
+
+  /* ===== 过渡 ===== */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.5s ease-out;
+  --transition-spring: 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ===== 阴影 ===== */
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-card-hover: 0 8px 25px rgba(0,0,0,0.08), 0 2px 8px rgba(0,0,0,0.04);
+  --shadow-modal: 0 20px 60px rgba(0,0,0,0.15);
+  --shadow-focus: 0 0 0 3px rgba(79,70,229,0.15);
+  --shadow-login: 0 4px 24px rgba(79,70,229,0.12), 0 1px 4px rgba(0,0,0,0.05);
+  --shadow-btn: 0 2px 8px rgba(79,70,229,0.25);
+
+  /* ===== 渐变 ===== */
+  --gradient-primary: linear-gradient(135deg, #7C3AED, #4F46E5);
+  --gradient-login-bg: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 30%, #F5F3FF 70%, #EDE9FE 100%);
+  --gradient-login-bg-teacher: linear-gradient(135deg, #FFF7ED 0%, #FED7AA 25%, #FEF3C7 60%, #FFFBEB 100%);
+  --gradient-sidebar: linear-gradient(180deg, #312E81 0%, #1E1B4B 40%, #17203D 100%);
+  --gradient-card-blue: linear-gradient(135deg, #EFF6FF, #DBEAFE);
+  --gradient-card-green: linear-gradient(135deg, #ECFDF5, #D1FAE5);
+  --gradient-card-purple: linear-gradient(135deg, #F5F3FF, #EDE9FE);
+  --gradient-card-orange: linear-gradient(135deg, #FFF7ED, #FFEDD5);
+
+  /* ===== 字体 ===== */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ===== 全局 :focus-visible 可访问性 ===== */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ===== 尊重用户动画偏好 ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
